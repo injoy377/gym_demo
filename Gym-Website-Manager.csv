@@ -1,0 +1,151 @@
+﻿key,value,note
+name,Iron Pulse Fitness,Public business data only
+shortName,IRON PULSE,Public business data only
+tagline,BUILD STRENGTH. BUILD YOURSELF.,Public business data only
+taglineBn,শক্তি গড়ো। নিজেকে গড়ো।,Public business data only
+description,"Your space to get stronger. Modern training, supportive coaches and a community that moves with you.",Public business data only
+descriptionBn,নিজের শক্তি ও ফিটনেস গড়ে তোলার জায়গা। প্রশিক্ষক ও সহায়ক পরিবেশ।,Public business data only
+theme,lime,Public business data only
+logo,assets/images/logo.svg,Public business data only
+hero,assets/images/hero.svg,Public business data only
+phone,,Public business data only
+whatsapp,,Public business data only
+email,,Public business data only
+address,"24 Forge Avenue, Kolkata, West Bengal 700000 (fictional demo address)",Public business data only
+mapsUrl,,Public business data only
+mapEmbed,,Public business data only
+social.instagram,,Public business data only
+social.facebook,,Public business data only
+social.youtube,,Public business data only
+offer.enabled,true,Public business data only
+offer.title,TRAIN TOGETHER.,Public business data only
+offer.text,Ask about student and buddy membership offers.,Public business data only
+offer.expires,,Public business data only
+trial,true,Public business data only
+review.rating,4.8,Public business data only
+review.count,126,Public business data only
+review.url,,Public business data only
+review.writeUrl,,Public business data only
+review.testimonials,[],Public business data only
+sections.offer,true,Public business data only
+sections.goals,true,Public business data only
+sections.programs,true,Public business data only
+sections.plans,true,Public business data only
+sections.trainers,true,Public business data only
+sections.facilities,true,Public business data only
+sections.gallery,true,Public business data only
+sections.schedule,true,Public business data only
+sections.reviews,true,Public business data only
+sections.tools,true,Public business data only
+sections.visit,true,Public business data only
+sections.faq,true,Public business data only
+plans.0.name,Starter,Public business data only
+plans.0.duration,1,Public business data only
+plans.0.price,799,Public business data only
+plans.0.benefits,"[""Gym access"", ""Cardio & strength zones"", ""General trainer guidance""]",Public business data only
+plans.0.featured,false,Public business data only
+plans.1.name,Momentum,Public business data only
+plans.1.duration,3,Public business data only
+plans.1.price,1999,Public business data only
+plans.1.benefits,"[""All standard gym facilities"", ""Trainer orientation"", ""Three months of access""]",Public business data only
+plans.1.featured,true,Public business data only
+plans.2.name,Commit,Public business data only
+plans.2.duration,12,Public business data only
+plans.2.price,5999,Public business data only
+plans.2.benefits,"[""Annual gym access"", ""Standard facilities"", ""Fitness consultation""]",Public business data only
+plans.2.featured,false,Public business data only
+programs.0.name,Strength training,Public business data only
+programs.0.description,"Free weights, resistance machines and guided technique.",Public business data only
+programs.0.image,assets/images/strength.svg,Public business data only
+programs.1.name,Cardio & endurance,Public business data only
+programs.1.description,Build cardiovascular fitness at your own pace.,Public business data only
+programs.1.image,assets/images/cardio.svg,Public business data only
+programs.2.name,Personal training,Public business data only
+programs.2.description,Individual coaching and a plan tailored to your goals.,Public business data only
+programs.2.image,assets/images/coach.svg,Public business data only
+programs.3.name,Functional fitness,Public business data only
+programs.3.description,"Movement, mobility and conditioning.",Public business data only
+programs.3.image,assets/images/functional.svg,Public business data only
+programs.4.name,Beginner orientation,Public business data only
+programs.4.description,Learn safe equipment use and build confidence.,Public business data only
+programs.4.image,assets/images/coach.svg,Public business data only
+programs.5.name,Group workouts,Public business data only
+programs.5.description,Trainer-led sessions in a supportive setting.,Public business data only
+programs.5.image,assets/images/functional.svg,Public business data only
+trainers.0.name,Coach Ayan (demo),Public business data only
+trainers.0.role,Strength coach,Public business data only
+trainers.0.experience,5 years (sample),Public business data only
+trainers.0.qualifications,Sample profile; qualifications to be verified,Public business data only
+trainers.0.image,assets/images/coach.svg,Public business data only
+trainers.0.instagram,,Public business data only
+trainers.1.name,Coach Riya (demo),Public business data only
+trainers.1.role,Fitness coach,Public business data only
+trainers.1.experience,4 years (sample),Public business data only
+trainers.1.qualifications,Sample profile; qualifications to be verified,Public business data only
+trainers.1.image,assets/images/functional.svg,Public business data only
+trainers.1.instagram,,Public business data only
+gallery.0.title,Training floor,Public business data only
+gallery.0.image,assets/images/hero.svg,Public business data only
+gallery.1.title,Strength zone,Public business data only
+gallery.1.image,assets/images/strength.svg,Public business data only
+gallery.2.title,Cardio zone,Public business data only
+gallery.2.image,assets/images/cardio.svg,Public business data only
+gallery.3.title,Functional area,Public business data only
+gallery.3.image,assets/images/functional.svg,Public business data only
+gallery.4.title,Coaching area,Public business data only
+gallery.4.image,assets/images/coach.svg,Public business data only
+gallery.5.title,Equipment detail,Public business data only
+gallery.5.image,assets/images/gallery.svg,Public business data only
+facilities,"[""Free weights"", ""Cardio zone"", ""Air conditioning"", ""Lockers"", ""Drinking water"", ""Unisex gym"", ""Music system"", ""Trainer guidance""]",Public business data only
+hours.0.day,0,Public business data only
+hours.0.slots,"[[""07:00"", ""12:00""]]",Public business data only
+hours.1.day,1,Public business data only
+hours.1.slots,"[[""05:30"", ""12:00""], [""16:00"", ""22:00""]]",Public business data only
+hours.2.day,2,Public business data only
+hours.2.slots,"[[""05:30"", ""12:00""], [""16:00"", ""22:00""]]",Public business data only
+hours.3.day,3,Public business data only
+hours.3.slots,"[[""05:30"", ""12:00""], [""16:00"", ""22:00""]]",Public business data only
+hours.4.day,4,Public business data only
+hours.4.slots,"[[""05:30"", ""12:00""], [""16:00"", ""22:00""]]",Public business data only
+hours.5.day,5,Public business data only
+hours.5.slots,"[[""05:30"", ""12:00""], [""16:00"", ""22:00""]]",Public business data only
+hours.6.day,6,Public business data only
+hours.6.slots,"[[""05:30"", ""12:00""], [""16:00"", ""22:00""]]",Public business data only
+holidays,[],Public business data only
+schedule.0.day,Mon,Public business data only
+schedule.0.morning,Strength,Public business data only
+schedule.0.evening,Cardio,Public business data only
+schedule.1.day,Tue,Public business data only
+schedule.1.morning,Mobility,Public business data only
+schedule.1.evening,Functional,Public business data only
+schedule.2.day,Wed,Public business data only
+schedule.2.morning,Cardio,Public business data only
+schedule.2.evening,Group workout,Public business data only
+schedule.3.day,Thu,Public business data only
+schedule.3.morning,Strength,Public business data only
+schedule.3.evening,Mobility,Public business data only
+schedule.4.day,Fri,Public business data only
+schedule.4.morning,Functional,Public business data only
+schedule.4.evening,Group workout,Public business data only
+schedule.5.day,Sat,Public business data only
+schedule.5.morning,Orientation,Public business data only
+schedule.5.evening,Open training,Public business data only
+schedule.6.day,Sun,Public business data only
+schedule.6.morning,Open training,Public business data only
+schedule.6.evening,Closed,Public business data only
+faq.0.q,Can beginners join?,Public business data only
+faq.0.a,Yes. Ask about supervised orientation and trainer guidance.,Public business data only
+faq.1.q,Is the gym unisex?,Public business data only
+faq.1.a,This demo shows a unisex gym. Confirm the actual admission policy.,Public business data only
+faq.2.q,Is personal training included?,Public business data only
+faq.2.a,Personal training availability and additional fees must be confirmed.,Public business data only
+faq.3.q,Can I visit before joining?,Public business data only
+faq.3.a,Send a visit request. The gym will confirm the time.,Public business data only
+faq.4.q,Can under-18s join?,Public business data only
+faq.4.a,"Ask about the gym’s age policy, guardian consent and supervised training.",Public business data only
+faq.5.q,Are there joining fees?,Public business data only
+faq.5.a,Confirm all charges and membership terms with the gym before paying.,Public business data only
+faq.6.q,Can I freeze my membership?,Public business data only
+faq.6.a,Ask the gym about its cancellation and freeze policy.,Public business data only
+videoUrl,,Public business data only
+privacy,"Enquiries open your phone or WhatsApp app. This site has no member database, payments or health-data collection.",Public business data only

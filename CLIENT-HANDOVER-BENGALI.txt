@@ -1,0 +1,11 @@
+আপনার জিমের website — ব্যবহার নির্দেশিকা
+
+Website link: ____________________
+Google Sheet edit link: ____________________
+Cloudflare account: আপনার নিজস্ব account (password এখানে লিখবেন না)
+
+১. Membership/offer/timing update: Google Sheet খুলে B column-এর নির্ধারিত value বদলান। A column-এর key বদলাবেন না। Website reload করে verify করুন। Public data ছাড়া কোনো ব্যক্তিগত তথ্য Sheet-এ রাখবেন না।
+২. ছবি/ডিজাইন/নতুন section: website source backup-এর gym-config.js customizer-এ import করে update করুন। Complete website ZIP পুনরায় export করে নিজের hosting account-এ redeploy করুন।
+৩. WhatsApp booking request আপনাকেই confirm করতে হবে। Google review ও map links সত্য কিনা পরীক্ষা করুন।
+৪. Website এবং Sheet আপনার account-এ থাকবে। কোনো compulsory monthly fee নেই; hosting provider-এর applicable terms/limits প্রযোজ্য।
+৫. Source ZIP ও config backup নিরাপদে রাখুন। Temporary access remove করার পরেও website চালু থাকবে।
